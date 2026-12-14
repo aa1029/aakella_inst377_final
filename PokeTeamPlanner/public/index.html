@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Pokémon data and build a balanced team with PokéTeam Planner.">
+  <title>PokéTeam Planner | Explore Pokémon</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.1.0"></script>
+  <script src="/js/home.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="PokéTeam Planner home"><span class="brand-ball">P</span><span>PokéTeam <strong>Planner</strong></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="/">Explore</a>
+      <a href="/build-team">Build Team <span class="nav-count" id="nav-team-count">0</span></a>
+      <a href="/about">About</a>
+      <a href="/help">Help</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero hero-compact">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h1>Build a team that <span>works together.</span></h1>
+        <p>Explore Pokémon, compare their types and stats, and put together a team of six.</p>
+        <a class="button button-light" href="/build-team">Open my team <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-decoration" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-pokeball"><span></span></div></div>
+    </section>
+
+    <section class="content-section" aria-labelledby="explore-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">POKÉDEX EXPLORER</p><h2 id="explore-heading">Find your Pokémon</h2><p class="muted">Choose a Pokémon to view its details and add it to your team.</p></div>
+        <span class="result-count" id="result-count">Loading Pokémon…</span>
+      </div>
+      <div class="search-panel">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="pokemon-search" type="search" placeholder="Search by name…" autocomplete="off"><kbd>/</kbd></label>
+        <div class="filter-group"><label class="filter-control" for="type-filter"><span>Type</span><select id="type-filter"><option value="all">All types</option></select></label><label class="filter-control" for="generation-filter"><span>Generation</span><select id="generation-filter"><option value="all">All generations</option><option value="1">Generation I</option><option value="2">Generation II</option><option value="3">Generation III</option><option value="4">Generation IV</option><option value="5">Generation V</option><option value="6">Generation VI</option><option value="7">Generation VII</option><option value="8">Generation VIII</option><option value="9">Generation IX</option></select></label></div>
+      </div>
+      <div class="browse-layout">
+        <div>
+          <div id="pokemon-grid" class="pokemon-grid" aria-live="polite"><div class="loading-card">Loading Pokémon from PokéAPI…</div></div>
+          <div class="list-footer"><button class="button button-outline" id="load-more" type="button">Load more Pokémon</button></div>
+        </div>
+        <aside class="detail-panel" aria-labelledby="detail-heading">
+          <div class="panel-kicker">POKÉMON DETAILS</div>
+          <div id="pokemon-detail" class="detail-empty"><div class="detail-placeholder-ball">P</div><h3 id="detail-heading">Select a Pokémon</h3><p>Its sprite, type, abilities, and base stats will appear here.</p></div>
+        </aside>
+      </div>
+      <p class="status-message" id="home-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>PokéTeam Planner</span><span>Pokémon data provided by <a href="https://pokeapi.co/" target="_blank" rel="noreferrer">PokéAPI</a>.</span></footer>
+</body>
+</html>

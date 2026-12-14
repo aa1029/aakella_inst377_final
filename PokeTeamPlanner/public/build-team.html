@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Build a six-Pokémon team and review its type coverage.">
+  <title>PokéTeam Planner | Build Team</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/js/build-team.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="PokéTeam Planner home"><span class="brand-ball">P</span><span>PokéTeam <strong>Planner</strong></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/">Explore</a><a class="active" href="/build-team">Build Team <span class="nav-count" id="nav-team-count">0</span></a><a href="/about">About</a><a href="/help">Help</a></nav>
+  </header>
+  <main class="page-shell">
+    <section class="page-intro"><p class="eyebrow">TEAM WORKSHOP</p><h1>Build your <span>six.</span></h1><p class="muted">Arrange your selected Pokémon, review type coverage, and save a team for later.</p></section>
+    <section class="team-workspace">
+      <div class="team-main panel">
+        <div class="panel-heading"><div><p class="eyebrow">YOUR ACTIVE TEAM</p><h2>Team lineup</h2></div><span class="result-count" id="team-count">0 / 6 Pokémon</span></div>
+        <div id="team-slots" class="team-slots"></div>
+        <div class="save-row"><label class="field-label" for="team-name">Team name<input id="team-name" maxlength="40" type="text" placeholder="e.g. First Adventure"></label><button class="button button-primary" id="save-team" type="button">Save team</button></div>
+        <p id="team-status" class="status-message" role="status" aria-live="polite"></p>
+      </div>
+      <aside class="coverage-panel panel">
+        <div class="panel-heading"><div><p class="eyebrow">AT A GLANCE</p><h2>Type coverage</h2></div></div>
+        <div class="chart-wrap"><canvas id="type-chart" aria-label="Doughnut chart showing Pokémon types on this team"></canvas><div id="chart-empty" class="chart-empty">Add Pokémon<br>to see your chart</div></div>
+        <div id="type-legend" class="type-legend"><p class="muted small">Your team's type distribution will appear here.</p></div>
+      </aside>
+    </section>
+    <section class="content-section weakness-section panel">
+      <div class="panel-heading"><div><p class="eyebrow">DEFENSIVE CHECK</p><h2>Potential team weaknesses</h2><p class="muted">Counts show how many selected Pokémon take super-effective damage from each attacking type.</p></div></div>
+      <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Attacking type</th><th scope="col">Weak members</th><th scope="col">Resistant members</th><th scope="col">Immune members</th></tr></thead><tbody id="weakness-rows"><tr><td colspan="4" class="muted">Add Pokémon to calculate type effectiveness.</td></tr></tbody></table></div>
+    </section>
+    <section class="content-section saved-section panel">
+      <div class="panel-heading"><div><p class="eyebrow">SUPABASE DATABASE</p><h2>Saved teams</h2><p class="muted">Save your lineup and load it again whenever you return.</p></div><button class="button button-outline button-small" id="refresh-teams" type="button">Refresh</button></div>
+      <div id="saved-teams" class="saved-team-list"><p class="muted">Loading saved teams…</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>PokéTeam Planner</span><span>Team storage powered by Supabase.</span></footer>
+</body>
+</html>

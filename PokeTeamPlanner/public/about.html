@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about the PokéTeam Planner project.">
+  <title>PokéTeam Planner | About</title><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/"><span class="brand-ball">P</span><span>PokéTeam <strong>Planner</strong></span></a><nav class="main-nav" aria-label="Main navigation"><a href="/">Explore</a><a href="/build-team">Build Team</a><a class="active" href="/about">About</a><a href="/help">Help</a></nav></header>
+  <main class="page-shell narrow-shell">
+    <section class="page-intro"><p class="eyebrow">ABOUT THE PROJECT</p><h1>Pokémon info, <span>in one place.</span></h1><p class="muted">A semester project focused on making team planning easier for Pokémon players.</p></section>
+    <section class="panel prose-panel">
+      <h2>The problem I'm addressing</h2>
+      <p>Pokémon players often have to look up individual Pokémon on different pages to compare their types, stats, and weaknesses. That can make it difficult to understand how six Pokémon work together as a team.</p>
+      <p>PokéTeam Planner brings the most useful information into one simple workflow. Users can browse Pokémon, inspect their details, add up to six members to a team, and review a visual summary of type coverage and defensive weaknesses.</p>
+      <h2>Who it's for</h2>
+      <p>The application is intended for casual Pokémon players, fans, and students who want a convenient way to explore Pokémon data and organize a team. It is not designed to simulate competitive battles or automatically create an optimal team.</p>
+      <h2>How it works</h2>
+      <div class="architecture-list"><div><strong>HTML, CSS & vanilla JavaScript</strong><span>Build the pages, handle interactions, and call the application's backend.</span></div><div><strong>Express / Node.js on Vercel</strong><span>Provide server-side routes, request PokéAPI data, and communicate with Supabase.</span></div><div><strong>PokéAPI</strong><span>Supplies Pokémon, sprite, stat, type, and type-effectiveness data.</span></div><div><strong>Supabase</strong><span>Stores team names and the Pokémon assigned to each team slot.</span></div></div>
+      <h2>Libraries</h2>
+      <p><strong>Fuse.js</strong> provides fuzzy matching for the Pokémon search box. <strong>Chart.js</strong> renders the type-distribution chart on the team page. Both libraries run in the browser and add visible front-end functionality.</p>
+      <p class="small muted">This is an independent student project. Pokémon names and game data are provided by PokéAPI and are not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>PokéTeam Planner</span><span>Made as an INST 377 semester project.</span></footer>
+</body>
+</html>

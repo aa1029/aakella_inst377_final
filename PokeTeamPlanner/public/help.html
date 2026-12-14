@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Instructions for using PokéTeam Planner.">
+  <title>PokéTeam Planner | Help</title><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/"><span class="brand-ball">P</span><span>PokéTeam <strong>Planner</strong></span></a><nav class="main-nav" aria-label="Main navigation"><a href="/">Explore</a><a href="/build-team">Build Team</a><a href="/about">About</a><a class="active" href="/help">Help</a></nav></header>
+  <main class="page-shell narrow-shell">
+    <section class="page-intro"><p class="eyebrow">QUICK GUIDE</p><h1>How to use <span>the planner.</span></h1><p class="muted">A few simple steps to build and save your Pokémon team.</p></section>
+    <section class="panel prose-panel help-steps">
+      <article class="help-step"><span class="step-number">01</span><div><h2>Search for Pokémon</h2><p>Open Explore and type a Pokémon name into the search field. Fuse.js helps find close matches. Use the type and generation filters to narrow the list.</p></div></article>
+      <article class="help-step"><span class="step-number">02</span><div><h2>View Pokémon details</h2><p>Select a Pokémon card to load its sprite, types, abilities, and six base stats from PokéAPI.</p></div></article>
+      <article class="help-step"><span class="step-number">03</span><div><h2>Add Pokémon to your team</h2><p>Choose Add to Team in the details panel. A team can contain up to six different Pokémon. Open Build Team to review or remove team members.</p></div></article>
+      <article class="help-step"><span class="step-number">04</span><div><h2>Review type coverage</h2><p>The doughnut chart shows how many selected Pokémon have each type. The weakness table checks each selected Pokémon's defensive type matchups and counts vulnerable, resistant, and immune members.</p></div></article>
+      <article class="help-step"><span class="step-number">05</span><div><h2>Save and reload a team</h2><p>Enter a team name and choose Save Team. The team is stored in Supabase. Use the Saved Teams list to load or delete a saved lineup.</p></div></article>
+      <h2>Frequently asked questions</h2>
+      <details><summary>Why is a Pokémon not appearing in the first list?</summary><p>The explorer loads a paginated list. Choose Load more Pokémon to retrieve the next group of entries.</p></details>
+      <details><summary>Why can't I save a team?</summary><p>Saved teams require the Supabase project URL, server-side service key, and database tables to be configured. The application will still allow local team building without those settings.</p></details>
+      <details><summary>Are saved teams private?</summary><p>This class-project version does not include user accounts. Teams stored in the shared database may be visible to anyone using the deployed app. Do not store personal or sensitive information.</p></details>
+      <details><summary>Does the app choose the best competitive team?</summary><p>No. It displays Pokémon data and basic type coverage to help users make their own decisions. It does not simulate battles or evaluate movesets.</p></details>
+    </section>
+  </main>
+  <footer class="site-footer"><span>PokéTeam Planner</span><span>Need more details? See the About page.</span></footer>
+</body>
+</html>
