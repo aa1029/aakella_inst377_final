@@ -47,3 +47,6 @@ The public PokéAPI endpoints work without credentials. Supabase is required for
 | GET | `/api/teams` | Reads teams and team members from Supabase |
 | POST | `/api/teams` | Creates a team and its Pokémon rows in Supabase |
 | DELETE | `/api/teams/:id` | Deletes a saved team; members cascade-delete |
+
+## Vercel Deployment
+Here is the vercel deployment link for my webpage: https://aakellainst377final.vercel.app/
